@@ -45,9 +45,6 @@ exclude:
   - _posts
   - 404.html
   - images
-  - Temaris_primaria_des22.pdf
-  - irina-unicornio.png
-  - Miguel.foto.jpeg
   - README.md
   - Gemfile
   - Gemfile.lock
