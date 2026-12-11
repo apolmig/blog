@@ -35,3 +35,19 @@ kramdown:
   auto_ids: true
   hard_wrap: false
   syntax_highlighter: rouge
+
+# The blog now lives at https://miguelguerrero.eu/blog.html. Only index.html,
+# a redirect there, is published from this repository; everything below stays
+# in the repository but off the website.
+exclude:
+  - index.md
+  - about.md
+  - _posts
+  - 404.html
+  - images
+  - Temaris_primaria_des22.pdf
+  - irina-unicornio.png
+  - Miguel.foto.jpeg
+  - README.md
+  - Gemfile
+  - Gemfile.lock
